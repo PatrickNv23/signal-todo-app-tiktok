@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { TodoForm } from './components/todo-form';
+import { TodoList } from './components/todo-list';
+import { TodoFilter } from './components/todo-filter';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [TodoForm, TodoList, TodoFilter],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('signals-todo-tiktok');
+  protected readonly title: string = 'Signal To-Do List';
 }
