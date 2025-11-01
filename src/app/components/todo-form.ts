@@ -6,15 +6,17 @@ import { TodoApi } from '../services/todo-api';
   selector: 'app-todo-form',
   imports: [FormsModule],
   template: `
-    <form (submit)="addTask(); $event.preventDefault()">
+    <form (submit)="addTask(); $event.preventDefault()" class="flex gap-2">
       <input
       type="text"
       placeholder="Ingrese la nueva tarea"
+      class="grow p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
       [(ngModel)]="newTaskTitle"
       name="newTask"
     />
     <button
       type="submit"
+      class="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 disabled:bg-gray-400"
       [disabled]="isDisabled()"
     >
       Agregar

@@ -7,7 +7,6 @@ import { FilterType, FilterValue } from '../types/types';
   imports: [],
   template: `
 <div class="flex justify-between items-center mt-4 text-sm text-gray-600">
-    
     <span>
       {{ pendingCount() }} tareas pendientes
       {{ completedCount() }} tareas completadas
